@@ -1,5 +1,6 @@
 Image classifier project
-The objective of this exercise is to create an image classifier model that correctly identifies whether an image of a parking spot is occupied or not. Project uses Scikit-image to convert parking images to read, resize, and convert image data into an array. Images are further processed via Scikit-learn SVC to create a working model and stored via Pickle.
+
+The objective of this exercise is to create an image classifier model to automate the process of detecting and counting empty and occupied parking spots in a designated parking area. This project uses Scikit-image and Numpy for the processing of the raw image data. GridSearchCV is then used to test multiple parameters for the SVC, with the best model being used to create a working image classification model to be stored via Pickle.
 
 Project uses data from the following:
 https://www.kaggle.com/datasets/iasadpanwhar/parking-lot-detection-counter
